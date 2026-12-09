@@ -12,7 +12,11 @@ Ask it "What needs my attention this week?", "Help me close last month" or "Is m
 
 ## Install in Grok Bot
 
-Connect apps, Add a custom connector, Remote HTTPS, URL `https://moniary.com/api/mcp`, then sign in with your Moniary account. (Grok Build installs the whole plugin from the xAI plugin marketplace.)
+In a Grok Bot chat, write: "Add a custom MCP server named moniary at https://moniary.com/api/mcp". A Connect card appears; sign in with your Moniary account.
+
+In the Grok Bot desktop app you can also use Connect apps, then Add a custom connector (bottom of the panel), Remote HTTPS, URL `https://moniary.com/api/mcp`, then Add plugin.
+
+Grok Build installs the whole plugin from the xAI plugin marketplace.
 
 ## Sign-in
 

@@ -40,7 +40,7 @@ When the agent first calls Moniary you sign in with your Moniary account and cho
 
 Grok Build: install the plugin from the xAI plugin marketplace (the entry points at `plugins/moniary` in this repository).
 
-Grok Bot: add the server as a custom connector. Connect apps, Add a custom connector, Remote HTTPS, URL `https://moniary.com/api/mcp`, then sign in with your Moniary account.
+Grok Bot: in a chat, write "Add a custom MCP server named moniary at https://moniary.com/api/mcp", then sign in with your Moniary account on the Connect card that appears. In the desktop app you can instead use Connect apps, Add a custom connector (bottom of the panel), Remote HTTPS, URL `https://moniary.com/api/mcp`, then Add plugin.
 
 ## Network and credentials
 
