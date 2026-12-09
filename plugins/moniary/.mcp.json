@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "moniary": {
+      "type": "http",
+      "url": "https://moniary.com/api/mcp"
+    }
+  }
+}

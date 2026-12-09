@@ -1,0 +1,20 @@
+{
+  "name": "moniary-plugin",
+  "interface": {
+    "displayName": "Moniary Plugin"
+  },
+  "plugins": [
+    {
+      "name": "moniary",
+      "source": {
+        "source": "local",
+        "path": "./plugins/moniary"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}

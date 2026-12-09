@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "moniary-plugin",
+  "description": "Moniary bookkeeper skill and hosted MCP server for Czech companies and sole traders.",
+  "owner": {
+    "name": "Sunamity, s.r.o.",
+    "email": "support@moniary.com"
+  },
+  "plugins": [
+    {
+      "name": "moniary",
+      "description": "Keep the books of a Czech company or sole trader in Moniary from your AI agent: what needs attention this week, the monthly close, preparing the DPH return, control statement and EC sales list, and the year end. Includes the Moniary bookkeeper skill and the hosted Moniary MCP server.",
+      "author": {
+        "name": "Sunamity, s.r.o."
+      },
+      "source": "./plugins/moniary",
+      "category": "finance",
+      "homepage": "https://moniary.com/en/docs"
+    }
+  ]
+}

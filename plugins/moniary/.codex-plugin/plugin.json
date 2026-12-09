@@ -1,0 +1,35 @@
+{
+  "name": "moniary",
+  "version": "0.1.0",
+  "description": "Keep the books of a Czech company or sole trader in Moniary: what needs attention, the monthly close, the DPH return, control statement and EC sales list, and the year end.",
+  "author": {
+    "name": "Sunamity, s.r.o.",
+    "email": "support@moniary.com",
+    "url": "https://moniary.com"
+  },
+  "homepage": "https://moniary.com/en/docs",
+  "repository": "https://github.com/sunamity/moniary-plugin",
+  "license": "MIT",
+  "keywords": ["accounting", "bookkeeping", "czech", "vat", "invoices", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Moniary",
+    "shortDescription": "Czech bookkeeping for agents",
+    "longDescription": "Connect your Moniary account to see what needs your attention this week, close the month, prepare the DPH return, control statement and EC sales list before their deadline, and get ready for the year end. Your agent prepares and checks; you approve anything that changes data or leaves Moniary, and you file in Moniary.",
+    "developerName": "Sunamity, s.r.o.",
+    "category": "Finance",
+    "capabilities": ["Interactive", "Write"],
+    "websiteURL": "https://moniary.com",
+    "privacyPolicyURL": "https://moniary.com/en/privacy-policy",
+    "termsOfServiceURL": "https://moniary.com/en/terms-of-service",
+    "defaultPrompt": [
+      "What needs my attention this week in Moniary?",
+      "Help me close last month in Moniary.",
+      "Is my DPH return ready for the next deadline?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "supportURL": "https://moniary.com/en/contact"
+  }
+}
